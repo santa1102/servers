@@ -8,7 +8,7 @@
 // @package
 package models
 
-// @notice The information related to a Syns user
+// @notice The information related to a Feedback
 type Feedback struct {
 	Email string `json:"email"`
 	Feedback string `json:"feedback" validate:"required,min=2"`
